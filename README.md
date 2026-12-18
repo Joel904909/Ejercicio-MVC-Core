@@ -2,6 +2,8 @@
 
 ## Pulso | Comisiones por vendedor
 
+**[Abrir la aplicación en Render](https://pulso-mvc-joel.onrender.com/)**
+
 Joel Chico · Ingeniería Web · UDLA
 
 Implementación en Laravel 12 basada en el ejercicio de [Video-MVC](https://github.com/JossuEL55/Video-MVC). Los nombres, fechas y porcentajes son ejemplos propios. La aplicación es de consulta y no necesita Node ni Vite.
