@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: pulso-mvc-joel
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: APP_KEY
+        sync: false

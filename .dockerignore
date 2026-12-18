@@ -1,0 +1,12 @@
+.env*
+.git
+vendor
+node_modules
+database/*.sqlite*
+storage/logs/*
+storage/framework/views/*.php
+storage/framework/sessions/*
+bootstrap/cache/*.php
+*.avi
+tests
+*.zip
